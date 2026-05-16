@@ -1,0 +1,58 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# next.js
+.next/
+out/
+
+# production
+build/
+dist/
+
+# testing
+coverage/
+test-results/
+playwright-report/
+.nyc_output/
+
+# env
+.env
+.env.*
+!.env.example
+
+# vercel
+.vercel/
+
+# supabase local artifacts
+.supabase/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# caches
+.turbo/
+.eslintcache
+.cache/
+
+# generated backups and exports
+backups/
+exports/
+
+# local planning docs
+loci-plan.md
+CLAUDE.md
+AGENTS.md
+
+# os/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# misc
+*.tsbuildinfo
